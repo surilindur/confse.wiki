@@ -1,4 +1,3 @@
-## Usage Examples (JSON)
 Below is a small script to illustrate the usage of the plugin. It is just for reference! Do not take it too seriously. I have not tested that specific script, but it should give a general idea of how to use the plugin.
 ```
 scriptname PunchinelloJSONTest
