@@ -38,7 +38,7 @@ begin _Function {}
         PrintToConsole "PU: key --> " + $( JsonKey ) + "." + $( TempArr["value"] )
     loop
 
-    PrintToConsole "PU: Test finished!"
+    PrintToConsole "PU: test finished!"
 
     sv_Destruct JsonFile JsonKey
 
