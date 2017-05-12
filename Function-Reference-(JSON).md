@@ -1,5 +1,3 @@
-## JSON Functions
-
 String (string_var) read and write:
 ```
 string_var:value JsonGetString string_var:filename string_var:key string_var:defaultreturn
